@@ -20,7 +20,7 @@ Measured on a MacBook Pro M1 with its built-in webcam.
 | Frame → key (p50 / p95), in a lighter 2D game | 68 / 85 ms |
 | Relaxed thumb read as "A held", worst 15 s of each game (2 games, replayed) | 94 % and 81 % → 42 % and 47 % |
 | Accidental B presses in one game (replayed) | 28 → 14, every real B still caught (11 of 11) |
-| Tests, run on every push (Python 3.11–3.13) | 153 |
+| Tests, run on every push (Python 3.11–3.13) | 163 |
 
 How each number was measured, and what changed to get it, is in [docs/phase3-progress.md](docs/phase3-progress.md).
 
