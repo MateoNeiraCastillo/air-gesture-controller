@@ -163,3 +163,7 @@ Results and design decisions are in [docs/](docs/).
 ## Authors
 
 Mateo Neira Castillo and Parth Deshmukh.
+
+## License
+
+[MIT](LICENSE)
